@@ -6,7 +6,7 @@ Computer Science student at Georgia Tech (Intelligence + Info Internetworks thre
 
 ### 🎓 About Me
 - 🏫 B.S. Computer Science @ Georgia Tech — Expected May 2028
-- 🧑‍💻 Technical Fellow @ [CodePath](https://codepath.org) — providing real-time debugging support and technical guidance to 200+ students across live coding sessions, while coordinating with a team of Fellows to maintain consistency across the program
+- 🧑‍💻 Tech Fellow @ [CodePath](https://codepath.org) — providing real-time debugging support and technical guidance to 200+ students across live coding sessions, while coordinating with a team of Fellows to maintain consistency across the program
 - 🌱 Currently deepening my skills in data structures, algorithms, and full-stack development
 
 ---
