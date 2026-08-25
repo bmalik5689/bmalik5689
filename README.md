@@ -1,6 +1,6 @@
 # Hi, I'm Bisma Malik 👋
 
-Computer Science student at Georgia Tech (Intelligence + Info Internetworks threads), building full-stack projects and helping others learn to code as a Technical Fellow at CodePath.
+Computer Science student at Georgia Tech (Intelligence + Info Internetworks threads), building full-stack projects and helping others learn to code as a Tech Fellow at CodePath.
 
 ---
 
